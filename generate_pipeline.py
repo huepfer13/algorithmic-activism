@@ -1347,7 +1347,10 @@ def salt_form_pruefung(text: str, sprache: str = "") -> tuple[bool, str]:
     # CJK/Hangul kennen keine Wortgrenzen: "\w+" zaehlt dort fast nichts, jede Zeile gaelte
     # als Fragment. Gemessen 2026-11-06: japanisches Kapitel mit 30 von 31 Zeilen unter der
     # Wortgrenze, obwohl der Text vollstaendige Saetze enthielt. Deshalb zeichenbasiert.
-    schrift = (sprache or "").upper() in ("ZH", "JA", "KO", "TH")
+    # Dichte Schriften: dort ist ein "Wort" oft zwei Zeichen, die Wortregel wuerde
+    # vollstaendige Saetze als Fragment verwerfen. Gemessen 2026-11-28: hebraeisches
+    # Kapitel mit 7 % "Fragmenten", die in Wahrheit kurze, komplette Saetze waren.
+    schrift = (sprache or "").upper() in ("ZH", "JA", "KO", "TH", "HE", "AR", "FA", "HI")
     def zu_kurz(z: str) -> bool:
         if schrift:
             return len(re.findall(r"[^\W\d_]", z)) <= 6
