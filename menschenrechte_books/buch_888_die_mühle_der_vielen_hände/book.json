@@ -1,0 +1,19 @@
+{
+  "book_id": "buch_888_die_mühle_der_vielen_hände",
+  "title": "Die Mühle der vielen Hände",
+  "pov": "third_person",
+  "language": "DE",
+  "style": "Fabel",
+  "setting_summary": "In einer engen Talmühle am Fluß arbeiten die Tiere des Waldes unter der Aufsicht des alten Mühlrats, der jede Handbewegung zählt und jedes Korn doppelt verbucht. Wer zu wenig mahlt, verliert seinen Anteil am Mehl; wer zu viel fragt, wird an das stille Rad gestellt. Ein trockener Sommer und ein zerrissenes Wasserrecht zwingen die Bewohner, über Würde, Stimme und gerechte Teilung neu zu streiten.",
+  "characters": [
+    "Granna Wiesel",
+    "Specht Klipp",
+    "Häsin Milda",
+    "Dachs Borun",
+    "Elster Zirra"
+  ],
+  "covered_articles": [],
+  "current_chapter": 0,
+  "created_at": "2026-11-28T23:05:49.435736+00:00",
+  "_hinweis": "current_chapter ist nur ein Cache — massgeblich ist der Dateibestand im Ordner."
+}
