@@ -177,18 +177,18 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 
 | Kennzahl | Wert |
 |---|---:|
-| Bände | 908 |
-| Kapitel | 1306 |
-| Artikel-Abdeckung (Summe über Sprachen) | 474 / 570 |
+| Bände | 910 |
+| Kapitel | 1307 |
+| Artikel-Abdeckung (Summe über Sprachen) | 475 / 570 |
 | Sprachen | 19 |
-| Zeichen im Korpus | 4.098.518 |
+| Zeichen im Korpus | 4.102.842 |
 
 **Abdeckung je Sprache** (Kapitel / Artikel von 30)
 
 | Sprache | Bände | Kapitel | Artikel |
 |---|---:|---:|---:|
 | AR | 43 | 27 | 24 / 30 |
-| DE | 59 | 507 | 30 / 30 |
+| DE | 60 | 507 | 30 / 30 |
 | EN | 61 | 145 | 24 / 30 |
 | ES | 51 | 33 | 24 / 30 |
 | FA | 31 | 30 | 25 / 30 |
@@ -200,7 +200,7 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 | JA | 76 | 74 | 26 / 30 |
 | KO | 72 | 72 | 26 / 30 |
 | NL | 71 | 70 | 25 / 30 |
-| PT | 43 | 27 | 24 / 30 |
+| PT | 44 | 28 | 25 / 30 |
 | RU | 24 | 25 | 24 / 30 |
 | SV | 69 | 69 | 24 / 30 |
 | SW | 42 | 28 | 24 / 30 |
@@ -211,12 +211,12 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 
 | Variante | Bände | Anteil |
 |---|---:|---:|
-| A | 263 | 29% |
+| A | 264 | 29% |
 | A2 | 5 | 1% |
 | B | 25 | 3% |
 | C | 25 | 3% |
 | C2 | 3 | 0% |
-| C3 | 587 | 65% |
+| C3 | 588 | 65% |
 
 **Stil-Verteilung** (Stil ist je Band fest; innerhalb eines Bandes wechselt er nicht)
 
@@ -227,7 +227,7 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 | Drame_Judiciaire | 28 |
 | Sayansi_Dystopia | 24 |
 | 科幻反乌托邦 | 24 |
-| SciFi_Distopia | 22 |
+| SciFi_Distopia | 23 |
 | Parable | 17 |
 | Satire | 10 |
 | SciFi_Distopía | 10 |
@@ -238,11 +238,11 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 **Ketten-Tiefe** (jedes Kapitel liest genau das VORHERIGE Kapitel, nicht die ganze Historie)
 
 * Kapitel je Band: Median 1 · Maximum 28
-* Kontext je Kapitel: ein Vorgängerkapitel, im Mittel 3138 Zeichen (~785 Tokens)
+* Kontext je Kapitel: ein Vorgängerkapitel, im Mittel 3139 Zeichen (~785 Tokens)
 
 **Diversität** (je niedriger der erste Wert, desto weniger Schablone)
 
 * Häufigste Stil-Phrase: `filtered reese bass` in 17% der Zuordnungen
-* Bände mit genau 5 Figuren: 840 von 898 (94%)
+* Bände mit genau 5 Figuren: 842 von 900 (94%)
 
 <!-- END_DYNAMIC_STATS -->
