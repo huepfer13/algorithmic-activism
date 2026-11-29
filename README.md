@@ -177,11 +177,11 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 
 | Kennzahl | Wert |
 |---|---:|
-| Bände | 907 |
-| Kapitel | 1305 |
-| Artikel-Abdeckung (Summe über Sprachen) | 473 / 570 |
+| Bände | 908 |
+| Kapitel | 1306 |
+| Artikel-Abdeckung (Summe über Sprachen) | 474 / 570 |
 | Sprachen | 19 |
-| Zeichen im Korpus | 4.095.844 |
+| Zeichen im Korpus | 4.098.518 |
 
 **Abdeckung je Sprache** (Kapitel / Artikel von 30)
 
@@ -199,7 +199,7 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 | IT | 48 | 31 | 25 / 30 |
 | JA | 76 | 74 | 26 / 30 |
 | KO | 72 | 72 | 26 / 30 |
-| NL | 70 | 69 | 24 / 30 |
+| NL | 71 | 70 | 25 / 30 |
 | PT | 43 | 27 | 24 / 30 |
 | RU | 24 | 25 | 24 / 30 |
 | SV | 69 | 69 | 24 / 30 |
@@ -216,13 +216,13 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 | B | 25 | 3% |
 | C | 25 | 3% |
 | C2 | 3 | 0% |
-| C3 | 586 | 65% |
+| C3 | 587 | 65% |
 
 **Stil-Verteilung** (Stil ist je Band fest; innerhalb eines Bandes wechselt er nicht)
 
 | Stil | Bände |
 |---|---:|
-| Songtext_Matrix | 532 |
+| Songtext_Matrix | 533 |
 | Distopia_SciFi | 30 |
 | Drame_Judiciaire | 28 |
 | Sayansi_Dystopia | 24 |
@@ -238,11 +238,11 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 **Ketten-Tiefe** (jedes Kapitel liest genau das VORHERIGE Kapitel, nicht die ganze Historie)
 
 * Kapitel je Band: Median 1 · Maximum 28
-* Kontext je Kapitel: ein Vorgängerkapitel, im Mittel 3139 Zeichen (~785 Tokens)
+* Kontext je Kapitel: ein Vorgängerkapitel, im Mittel 3138 Zeichen (~785 Tokens)
 
 **Diversität** (je niedriger der erste Wert, desto weniger Schablone)
 
 * Häufigste Stil-Phrase: `filtered reese bass` in 17% der Zuordnungen
-* Bände mit genau 5 Figuren: 839 von 897 (94%)
+* Bände mit genau 5 Figuren: 840 von 898 (94%)
 
 <!-- END_DYNAMIC_STATS -->
