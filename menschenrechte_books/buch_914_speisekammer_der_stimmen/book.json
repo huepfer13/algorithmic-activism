@@ -1,0 +1,19 @@
+{
+  "book_id": "buch_914_speisekammer_der_stimmen",
+  "title": "Speisekammer der Stimmen",
+  "pov": "third_person_manual",
+  "language": "DE",
+  "style": "Kochbuch",
+  "setting_summary": "Im abgeriegelten Speicherviertel \"Zwiebelgrund\" verwaltet die Allmende eine gemeinschaftliche Küche, deren Vorratskammern zugleich Archiv und Gefängnis sind: Wer eine Zutat beantragt, muss sie mit einer Aussage über die eigene Not begründen, die protokolliert und vorgelesen wird. Ein neuer Küchenrat rationiert Mehl, Salz und Worte, während draußen die Zuteilungskarten knapp werden und die Menschen beginnen, Rezepte als verschlüsselte Bittschriften zu tauschen.",
+  "characters": [
+    "Hedda Korbmacher",
+    "Milo Traufel",
+    "Sr. Anselm Riech",
+    "Greta Pfund",
+    "Der Küchenrat"
+  ],
+  "covered_articles": [],
+  "current_chapter": 0,
+  "created_at": "2026-11-29T23:05:51.558003+00:00",
+  "_hinweis": "current_chapter ist nur ein Cache — massgeblich ist der Dateibestand im Ordner."
+}
