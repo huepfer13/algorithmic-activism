@@ -177,11 +177,11 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 
 | Kennzahl | Wert |
 |---|---:|
-| Bände | 895 |
-| Kapitel | 1293 |
-| Artikel-Abdeckung (Summe über Sprachen) | 461 / 570 |
+| Bände | 896 |
+| Kapitel | 1294 |
+| Artikel-Abdeckung (Summe über Sprachen) | 462 / 570 |
 | Sprachen | 19 |
-| Zeichen im Korpus | 4.062.581 |
+| Zeichen im Korpus | 4.064.453 |
 
 **Abdeckung je Sprache** (Kapitel / Artikel von 30)
 
@@ -205,7 +205,7 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 | SV | 69 | 69 | 24 / 30 |
 | SW | 42 | 28 | 24 / 30 |
 | UK | 45 | 28 | 25 / 30 |
-| ZH | 41 | 24 | 23 / 30 |
+| ZH | 42 | 25 | 24 / 30 |
 
 **Varianten (A = Wortlaut, B = Bedeutung, C = SALT)**
 
@@ -216,7 +216,7 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 | B | 25 | 3% |
 | C | 25 | 3% |
 | C2 | 3 | 0% |
-| C3 | 574 | 64% |
+| C3 | 575 | 64% |
 
 **Stil-Verteilung** (Stil ist je Band fest; innerhalb eines Bandes wechselt er nicht)
 
@@ -226,7 +226,7 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 | Distopia_SciFi | 29 |
 | Drame_Judiciaire | 27 |
 | Sayansi_Dystopia | 24 |
-| 科幻反乌托邦 | 23 |
+| 科幻反乌托邦 | 24 |
 | SciFi_Distopia | 22 |
 | Parable | 16 |
 | Satire | 10 |
@@ -238,11 +238,11 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 **Ketten-Tiefe** (jedes Kapitel liest genau das VORHERIGE Kapitel, nicht die ganze Historie)
 
 * Kapitel je Band: Median 1 · Maximum 28
-* Kontext je Kapitel: ein Vorgängerkapitel, im Mittel 3142 Zeichen (~785 Tokens)
+* Kontext je Kapitel: ein Vorgängerkapitel, im Mittel 3141 Zeichen (~785 Tokens)
 
 **Diversität** (je niedriger der erste Wert, desto weniger Schablone)
 
 * Häufigste Stil-Phrase: `filtered reese bass` in 17% der Zuordnungen
-* Bände mit genau 5 Figuren: 829 von 885 (94%)
+* Bände mit genau 5 Figuren: 830 von 886 (94%)
 
 <!-- END_DYNAMIC_STATS -->
