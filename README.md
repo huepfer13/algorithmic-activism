@@ -173,15 +173,15 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 <!-- START_DYNAMIC_STATS -->
 ### Live-Kennzahlen des Korpus
 
-*Generiert aus dem Bestand, nicht geschätzt — zuletzt: 2026-11-28*
+*Generiert aus dem Bestand, nicht geschätzt — zuletzt: 2026-11-29*
 
 | Kennzahl | Wert |
 |---|---:|
-| Bände | 885 |
-| Kapitel | 1283 |
-| Artikel-Abdeckung (Summe über Sprachen) | 451 / 570 |
+| Bände | 886 |
+| Kapitel | 1284 |
+| Artikel-Abdeckung (Summe über Sprachen) | 452 / 570 |
 | Sprachen | 19 |
-| Zeichen im Korpus | 4.032.911 |
+| Zeichen im Korpus | 4.036.304 |
 
 **Abdeckung je Sprache** (Kapitel / Artikel von 30)
 
@@ -195,7 +195,7 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 | FR | 45 | 27 | 24 / 30 |
 | HE | 28 | 29 | 24 / 30 |
 | HI | 26 | 27 | 24 / 30 |
-| ID | 27 | 27 | 23 / 30 |
+| ID | 28 | 28 | 24 / 30 |
 | IT | 46 | 29 | 23 / 30 |
 | JA | 74 | 72 | 24 / 30 |
 | KO | 70 | 70 | 24 / 30 |
@@ -216,13 +216,13 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 | B | 25 | 3% |
 | C | 25 | 3% |
 | C2 | 3 | 0% |
-| C3 | 564 | 64% |
+| C3 | 565 | 64% |
 
 **Stil-Verteilung** (Stil ist je Band fest; innerhalb eines Bandes wechselt er nicht)
 
 | Stil | Bände |
 |---|---:|
-| Songtext_Matrix | 517 |
+| Songtext_Matrix | 518 |
 | Distopia_SciFi | 28 |
 | Drame_Judiciaire | 27 |
 | Sayansi_Dystopia | 23 |
@@ -238,11 +238,11 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 **Ketten-Tiefe** (jedes Kapitel liest genau das VORHERIGE Kapitel, nicht die ganze Historie)
 
 * Kapitel je Band: Median 1 · Maximum 28
-* Kontext je Kapitel: ein Vorgängerkapitel, im Mittel 3143 Zeichen (~786 Tokens)
+* Kontext je Kapitel: ein Vorgängerkapitel, im Mittel 3144 Zeichen (~786 Tokens)
 
 **Diversität** (je niedriger der erste Wert, desto weniger Schablone)
 
 * Häufigste Stil-Phrase: `filtered reese bass` in 17% der Zuordnungen
-* Bände mit genau 5 Figuren: 819 von 875 (94%)
+* Bände mit genau 5 Figuren: 820 von 876 (94%)
 
 <!-- END_DYNAMIC_STATS -->
