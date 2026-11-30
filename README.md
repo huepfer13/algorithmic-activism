@@ -177,17 +177,17 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 
 | Kennzahl | Wert |
 |---|---:|
-| Bände | 915 |
-| Kapitel | 1312 |
-| Artikel-Abdeckung (Summe über Sprachen) | 480 / 570 |
+| Bände | 916 |
+| Kapitel | 1313 |
+| Artikel-Abdeckung (Summe über Sprachen) | 481 / 570 |
 | Sprachen | 19 |
-| Zeichen im Korpus | 4.118.480 |
+| Zeichen im Korpus | 4.121.073 |
 
 **Abdeckung je Sprache** (Kapitel / Artikel von 30)
 
 | Sprache | Bände | Kapitel | Artikel |
 |---|---:|---:|---:|
-| AR | 43 | 27 | 24 / 30 |
+| AR | 44 | 28 | 25 / 30 |
 | DE | 60 | 507 | 30 / 30 |
 | EN | 61 | 145 | 24 / 30 |
 | ES | 51 | 33 | 24 / 30 |
@@ -216,13 +216,13 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 | B | 25 | 3% |
 | C | 25 | 3% |
 | C2 | 3 | 0% |
-| C3 | 593 | 65% |
+| C3 | 594 | 65% |
 
 **Stil-Verteilung** (Stil ist je Band fest; innerhalb eines Bandes wechselt er nicht)
 
 | Stil | Bände |
 |---|---:|
-| Songtext_Matrix | 536 |
+| Songtext_Matrix | 537 |
 | Distopia_SciFi | 30 |
 | Drame_Judiciaire | 28 |
 | Sayansi_Dystopia | 25 |
@@ -243,6 +243,6 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 **Diversität** (je niedriger der erste Wert, desto weniger Schablone)
 
 * Häufigste Stil-Phrase: `filtered reese bass` in 17% der Zuordnungen
-* Bände mit genau 5 Figuren: 847 von 905 (94%)
+* Bände mit genau 5 Figuren: 848 von 906 (94%)
 
 <!-- END_DYNAMIC_STATS -->
