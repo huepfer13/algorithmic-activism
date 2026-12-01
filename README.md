@@ -173,15 +173,15 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 <!-- START_DYNAMIC_STATS -->
 ### Live-Kennzahlen des Korpus
 
-*Generiert aus dem Bestand, nicht geschätzt — zuletzt: 2026-11-30*
+*Generiert aus dem Bestand, nicht geschätzt — zuletzt: 2026-12-01*
 
 | Kennzahl | Wert |
 |---|---:|
-| Bände | 935 |
-| Kapitel | 1331 |
-| Artikel-Abdeckung (Summe über Sprachen) | 499 / 570 |
+| Bände | 936 |
+| Kapitel | 1332 |
+| Artikel-Abdeckung (Summe über Sprachen) | 500 / 570 |
 | Sprachen | 19 |
-| Zeichen im Korpus | 4.175.194 |
+| Zeichen im Korpus | 4.179.432 |
 
 **Abdeckung je Sprache** (Kapitel / Artikel von 30)
 
@@ -189,7 +189,7 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 |---|---:|---:|---:|
 | AR | 45 | 29 | 26 / 30 |
 | DE | 61 | 507 | 30 / 30 |
-| EN | 62 | 146 | 25 / 30 |
+| EN | 63 | 147 | 26 / 30 |
 | ES | 52 | 34 | 25 / 30 |
 | FA | 32 | 31 | 26 / 30 |
 | FR | 47 | 29 | 26 / 30 |
@@ -216,7 +216,7 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 | B | 25 | 3% |
 | C | 25 | 3% |
 | C2 | 3 | 0% |
-| C3 | 612 | 65% |
+| C3 | 613 | 65% |
 
 **Stil-Verteilung** (Stil ist je Band fest; innerhalb eines Bandes wechselt er nicht)
 
@@ -228,7 +228,7 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 | Sayansi_Dystopia | 26 |
 | 科幻反乌托邦 | 26 |
 | SciFi_Distopia | 24 |
-| Parable | 18 |
+| Parable | 19 |
 | Satire | 10 |
 | SciFi_Distopía | 10 |
 | Fable | 8 |
@@ -238,11 +238,11 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 **Ketten-Tiefe** (jedes Kapitel liest genau das VORHERIGE Kapitel, nicht die ganze Historie)
 
 * Kapitel je Band: Median 1 · Maximum 28
-* Kontext je Kapitel: ein Vorgängerkapitel, im Mittel 3137 Zeichen (~784 Tokens)
+* Kontext je Kapitel: ein Vorgängerkapitel, im Mittel 3138 Zeichen (~784 Tokens)
 
 **Diversität** (je niedriger der erste Wert, desto weniger Schablone)
 
 * Häufigste Stil-Phrase: `filtered reese bass` in 17% der Zuordnungen
-* Bände mit genau 5 Figuren: 865 von 925 (94%)
+* Bände mit genau 5 Figuren: 865 von 926 (93%)
 
 <!-- END_DYNAMIC_STATS -->
