@@ -1,0 +1,19 @@
+{
+  "book_id": "buch_964_neonhaut_über_grauwasser",
+  "title": "Neonhaut über Grauwasser",
+  "pov": "third_person",
+  "language": "DE",
+  "style": "Cyberpunk_Noir",
+  "setting_summary": "In der überfluteten Unterstadt von Grauwasser regiert der Konzern Helix-Sankt über Wasser, Strom und Trinkwasser, während die Bewohner in gestapelten Neonmodulen hausen und jede Bewegung über Implantat-Sensoren erfasst wird. Vera Kaltenbrunn betreibt einen illegalen Archivknoten, in dem gelöschte Stimmen und Verträge überleben, doch als ein Kurier mit einem datenversiegelten Körper auftaucht, gerät sie zwischen die Überwachungsapparate des Konzerns und die Schattenwirtschaft der Kanäle. Jede Entscheidung über Zugang, Wahrheit und Schweigen wird zum Verhandlungsfall über Würde, Leben und Gleichheit in einer Stadt, die ihre Bürger längst als Ressource verbucht hat.",
+  "characters": [
+    "Vera Kaltenbrunn",
+    "Milo Sander",
+    "Die Kurierin Ohm",
+    "Kommissar Halbmond",
+    "Sister Kobalt"
+  ],
+  "covered_articles": [],
+  "current_chapter": 0,
+  "created_at": "2026-12-01T23:05:53.171453+00:00",
+  "_hinweis": "current_chapter ist nur ein Cache — massgeblich ist der Dateibestand im Ordner."
+}
