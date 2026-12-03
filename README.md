@@ -177,11 +177,11 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 
 | Kennzahl | Wert |
 |---|---:|
-| Bände | 994 |
-| Kapitel | 1388 |
-| Artikel-Abdeckung (Summe über Sprachen) | 556 / 570 |
+| Bände | 995 |
+| Kapitel | 1389 |
+| Artikel-Abdeckung (Summe über Sprachen) | 557 / 570 |
 | Sprachen | 19 |
-| Zeichen im Korpus | 4.346.685 |
+| Zeichen im Korpus | 4.350.624 |
 
 **Abdeckung je Sprache** (Kapitel / Artikel von 30)
 
@@ -192,7 +192,7 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 | EN | 66 | 150 | 29 / 30 |
 | ES | 56 | 38 | 29 / 30 |
 | FA | 36 | 35 | 30 / 30 |
-| FR | 50 | 32 | 29 / 30 |
+| FR | 51 | 33 | 30 / 30 |
 | HE | 33 | 34 | 29 / 30 |
 | HI | 31 | 32 | 29 / 30 |
 | ID | 33 | 33 | 29 / 30 |
@@ -216,7 +216,7 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 | B | 25 | 3% |
 | C | 25 | 3% |
 | C2 | 3 | 0% |
-| C3 | 669 | 67% |
+| C3 | 670 | 67% |
 
 **Stil-Verteilung** (Stil ist je Band fest; innerhalb eines Bandes wechselt er nicht)
 
@@ -224,7 +224,7 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 |---|---:|
 | Songtext_Matrix | 587 |
 | Distopia_SciFi | 34 |
-| Drame_Judiciaire | 32 |
+| Drame_Judiciaire | 33 |
 | Sayansi_Dystopia | 29 |
 | 科幻反乌托邦 | 29 |
 | SciFi_Distopia | 27 |
@@ -243,6 +243,6 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 **Diversität** (je niedriger der erste Wert, desto weniger Schablone)
 
 * Häufigste Stil-Phrase: `filtered reese bass` in 16% der Zuordnungen
-* Bände mit genau 5 Figuren: 917 von 984 (93%)
+* Bände mit genau 5 Figuren: 917 von 985 (93%)
 
 <!-- END_DYNAMIC_STATS -->
