@@ -177,11 +177,11 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 
 | Kennzahl | Wert |
 |---|---:|
-| Bände | 999 |
-| Kapitel | 1393 |
-| Artikel-Abdeckung (Summe über Sprachen) | 561 / 570 |
+| Bände | 1000 |
+| Kapitel | 1394 |
+| Artikel-Abdeckung (Summe über Sprachen) | 562 / 570 |
 | Sprachen | 19 |
-| Zeichen im Korpus | 4.361.258 |
+| Zeichen im Korpus | 4.363.865 |
 
 **Abdeckung je Sprache** (Kapitel / Artikel von 30)
 
@@ -199,7 +199,7 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 | IT | 53 | 36 | 30 / 30 |
 | JA | 80 | 78 | 30 / 30 |
 | KO | 76 | 76 | 30 / 30 |
-| NL | 75 | 74 | 29 / 30 |
+| NL | 76 | 75 | 30 / 30 |
 | PT | 48 | 32 | 29 / 30 |
 | RU | 29 | 30 | 29 / 30 |
 | SV | 74 | 74 | 29 / 30 |
@@ -212,17 +212,17 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 | Variante | Bände | Anteil |
 |---|---:|---:|
 | A | 267 | 27% |
-| A2 | 5 | 1% |
-| B | 25 | 3% |
-| C | 25 | 3% |
+| A2 | 5 | 0% |
+| B | 25 | 2% |
+| C | 25 | 2% |
 | C2 | 3 | 0% |
-| C3 | 674 | 67% |
+| C3 | 675 | 68% |
 
 **Stil-Verteilung** (Stil ist je Band fest; innerhalb eines Bandes wechselt er nicht)
 
 | Stil | Bände |
 |---|---:|
-| Songtext_Matrix | 590 |
+| Songtext_Matrix | 591 |
 | Distopia_SciFi | 35 |
 | Drame_Judiciaire | 33 |
 | Sayansi_Dystopia | 29 |
@@ -238,11 +238,11 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 **Ketten-Tiefe** (jedes Kapitel liest genau das VORHERIGE Kapitel, nicht die ganze Historie)
 
 * Kapitel je Band: Median 1 · Maximum 28
-* Kontext je Kapitel: ein Vorgängerkapitel, im Mittel 3131 Zeichen (~783 Tokens)
+* Kontext je Kapitel: ein Vorgängerkapitel, im Mittel 3130 Zeichen (~783 Tokens)
 
 **Diversität** (je niedriger der erste Wert, desto weniger Schablone)
 
 * Häufigste Stil-Phrase: `filtered reese bass` in 16% der Zuordnungen
-* Bände mit genau 5 Figuren: 921 von 989 (93%)
+* Bände mit genau 5 Figuren: 922 von 990 (93%)
 
 <!-- END_DYNAMIC_STATS -->
