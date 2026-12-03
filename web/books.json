@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "count": 984,
+  "count": 1006,
   "books": [
     {
       "book_id": "buch_001_das_büro_der_unendlichkeit",
@@ -15667,6 +15667,644 @@
       ]
     },
     {
+      "book_id": "buch_1000_le_verdict_c_mittel",
+      "title": "Le Verdict",
+      "language": "FR",
+      "style": "Drame_Judiciaire",
+      "pov": "third_person",
+      "setting_summary": "La chambre arbitrale est installée dans un ancien couvent abandonné, transformé en lieu de réunion secret. La tension monte alors que les quatre protagonistes, Alexandre, Sophie, Julien et Lucas, se retrouvent piégés par la surveillance constante des caméras de sécurité.",
+      "characters": [
+        "Alexandre",
+        "Sophie",
+        "Julien",
+        "Lucas"
+      ],
+      "chapter_count": 1,
+      "covered_articles": [
+        "art_30"
+      ],
+      "words": 1071,
+      "reading_minutes": 5,
+      "cover": null,
+      "chapters": [
+        {
+          "file": "00_prolog.md",
+          "index": 0,
+          "title": "Prolog",
+          "article": "",
+          "ending_ok": "",
+          "attempts": "",
+          "model": "qwen2.5:7b",
+          "duration_seconds": "74.1",
+          "jaccard_max": "",
+          "tokens_generated": "881",
+          "manual_ending_code": "",
+          "backend": "ollama",
+          "genre": "Drame_Judiciaire",
+          "leak_free": "",
+          "words": 495,
+          "reading_minutes": 2
+        },
+        {
+          "file": "01_art_30_abschnitt_1_la_chambre_des_caméras.md",
+          "index": 1,
+          "title": "Abschnitt 1: La Chambre des Caméras",
+          "article": "art_30",
+          "ending_ok": "true",
+          "attempts": "1",
+          "model": "deepseek-chat",
+          "duration_seconds": "7.0",
+          "jaccard_max": "0.028",
+          "tokens_generated": "973",
+          "manual_ending_code": "H-30-01",
+          "backend": "deepseek",
+          "genre": "Drame_Judiciaire",
+          "leak_free": "true",
+          "words": 576,
+          "reading_minutes": 3
+        }
+      ]
+    },
+    {
+      "book_id": "buch_1000_the_locked_hearing_room",
+      "title": "The Locked Hearing Room",
+      "language": "EN",
+      "style": "Chamber_Play",
+      "pov": "third_person",
+      "setting_summary": "A decommissioned customs inspection chamber beneath a border archive, where four people are sealed in for a nine-hour evidentiary session that no one outside will acknowledge. The room's air, light, and single locked door are rationed by a remote supervisor who can hear everything but answer nothing, forcing the occupants to negotiate the terms of their own confinement and, eventually, the rights each believes the others have forfeited.",
+      "characters": [
+        "Mara Voss",
+        "Elias Brandt",
+        "Junia Reyes",
+        "Otto Krell"
+      ],
+      "chapter_count": 0,
+      "covered_articles": [],
+      "words": 487,
+      "reading_minutes": 2,
+      "cover": null,
+      "chapters": [
+        {
+          "file": "00_prolog.md",
+          "index": 0,
+          "title": "Prolog",
+          "article": "",
+          "ending_ok": "",
+          "attempts": "",
+          "model": "deepseek-chat",
+          "duration_seconds": "5.7",
+          "jaccard_max": "",
+          "tokens_generated": "664",
+          "manual_ending_code": "",
+          "backend": "deepseek",
+          "genre": "Chamber_Play",
+          "leak_free": "",
+          "words": 487,
+          "reading_minutes": 2
+        }
+      ]
+    },
+    {
+      "book_id": "buch_1001_he_c_mittel",
+      "title": "השעון של כיכר המלח",
+      "language": "HE",
+      "style": "Songtext_Matrix",
+      "pov": "first_person",
+      "setting_summary": "בעיר נמל קטנה המוקפת חומות, שעון הכיכר המרכזית קובע מתי מותר לדבר, לסחור ולצאת מהבית, וכל סטייה מזמנת קנס או מעצר. מירה, כותבת פרוטוקולים לשעבר, מגלה שהשעון מכוון בכוונה כדי לדחוק את התושבים אל תוך חובות, ומתחילה לתעד את הפערים בין הזמן הרשמי לזמן האמיתי. כשהתיעוד שלה הופך לרשומה ציבורית, נפתח מאבק על מי רשאי לקבוע את הזמן — ועל מי נחשב אדם שדברו נשמע.",
+      "characters": [
+        "מירה",
+        "עוז",
+        "חנה",
+        "בן־ציון",
+        "תמר"
+      ],
+      "chapter_count": 1,
+      "covered_articles": [
+        "art_30"
+      ],
+      "words": 628,
+      "reading_minutes": 3,
+      "cover": null,
+      "chapters": [
+        {
+          "file": "00_prolog.md",
+          "index": 0,
+          "title": "Prolog",
+          "article": "",
+          "ending_ok": "",
+          "attempts": "",
+          "model": "deepseek-chat",
+          "duration_seconds": "7.1",
+          "jaccard_max": "",
+          "tokens_generated": "681",
+          "manual_ending_code": "",
+          "backend": "deepseek",
+          "genre": "Songtext_Matrix",
+          "leak_free": "",
+          "words": 270,
+          "reading_minutes": 1
+        },
+        {
+          "file": "01_art_30_abschnitt_1_הרשת_של_השעון.md",
+          "index": 1,
+          "title": "Abschnitt 1: הָרֶשֶׁת שֶׁל הַשָּׁעוֹן",
+          "article": "art_30",
+          "ending_ok": "true",
+          "attempts": "1",
+          "model": "deepseek-chat",
+          "duration_seconds": "7.4",
+          "jaccard_max": "0.0",
+          "tokens_generated": "833",
+          "manual_ending_code": "Q-30-01",
+          "backend": "deepseek",
+          "genre": "Songtext_Matrix",
+          "leak_free": "true",
+          "words": 358,
+          "reading_minutes": 2
+        }
+      ]
+    },
+    {
+      "book_id": "buch_1002_hi_c_mittel",
+      "title": "काँच के शहर का गीत",
+      "language": "HI",
+      "style": "Songtext_Matrix",
+      "pov": "first_person",
+      "setting_summary": "एक काँच से घिरा शहर जहाँ हर आवाज़ गूँजती और गिनी जाती है, और चुप्पी सबसे महँगी चीज़ है। शहर की हवा में उमस और निगरानी का दबाव है, और रोज़गार तथा पानी दोनों सीमित हैं। अमरा और उसके साथी गीतों में छिपे सच को गाते हुए शहर के भीतर सम्मान, आवाज़ और जीवन के अधिकार की लड़ाई शुरू करते हैं।",
+      "characters": [
+        "अमरा",
+        "कबीर",
+        "रोशनी",
+        "तारा",
+        "बंदा"
+      ],
+      "chapter_count": 1,
+      "covered_articles": [
+        "art_30"
+      ],
+      "words": 543,
+      "reading_minutes": 3,
+      "cover": null,
+      "chapters": [
+        {
+          "file": "00_prolog.md",
+          "index": 0,
+          "title": "Prolog",
+          "article": "",
+          "ending_ok": "",
+          "attempts": "",
+          "model": "deepseek-chat",
+          "duration_seconds": "6.2",
+          "jaccard_max": "",
+          "tokens_generated": "757",
+          "manual_ending_code": "",
+          "backend": "deepseek",
+          "genre": "Songtext_Matrix",
+          "leak_free": "",
+          "words": 262,
+          "reading_minutes": 1
+        },
+        {
+          "file": "01_art_30_abschnitt_1_कच_क_नच_क_गनत.md",
+          "index": 1,
+          "title": "Abschnitt 1: काँच के नीचे की गिनती",
+          "article": "art_30",
+          "ending_ok": "true",
+          "attempts": "1",
+          "model": "deepseek-chat",
+          "duration_seconds": "5.0",
+          "jaccard_max": "0.167",
+          "tokens_generated": "725",
+          "manual_ending_code": "Q-30-01",
+          "backend": "deepseek",
+          "genre": "Songtext_Matrix",
+          "leak_free": "true",
+          "words": 281,
+          "reading_minutes": 1
+        }
+      ]
+    },
+    {
+      "book_id": "buch_1003_nyanyian_gerbang_kabut_c_mittel",
+      "title": "Nyanyian Gerbang Kabut",
+      "language": "ID",
+      "style": "Songtext_Matrix",
+      "pov": "first_person",
+      "setting_summary": "Di kota pelabuhan yang selalu tertutup kabut, sebuah gerbang besar mengatur siapa yang boleh bernapas di udara bersih dan siapa yang harus menunggu di zona asap. Setiap warga membawa jam pasir pribadi yang terus menetes; bila habis, suara mereka dicabut dari daftar kota. Sari, penyanyi jalanan, menemukan bahwa lagu-lagu lama bisa mengembalikan butir pasir yang hilang, dan sejak itu gerbang mulai menghitung setiap nada yang ia lantunkan.",
+      "characters": [
+        "Sari",
+        "Bram",
+        "Nur",
+        "Tegar",
+        "Ibu Wulan"
+      ],
+      "chapter_count": 1,
+      "covered_articles": [
+        "art_30"
+      ],
+      "words": 542,
+      "reading_minutes": 3,
+      "cover": null,
+      "chapters": [
+        {
+          "file": "00_prolog.md",
+          "index": 0,
+          "title": "Prolog",
+          "article": "",
+          "ending_ok": "",
+          "attempts": "",
+          "model": "deepseek-chat",
+          "duration_seconds": "4.4",
+          "jaccard_max": "",
+          "tokens_generated": "549",
+          "manual_ending_code": "",
+          "backend": "deepseek",
+          "genre": "Songtext_Matrix",
+          "leak_free": "",
+          "words": 259,
+          "reading_minutes": 1
+        },
+        {
+          "file": "01_art_30_abschnitt_1_lagu_dari_zona_asap.md",
+          "index": 1,
+          "title": "Abschnitt 1: Lagu dari Zona Asap",
+          "article": "art_30",
+          "ending_ok": "true",
+          "attempts": "1",
+          "model": "deepseek-chat",
+          "duration_seconds": "4.8",
+          "jaccard_max": "0.025",
+          "tokens_generated": "605",
+          "manual_ending_code": "Q-30-01",
+          "backend": "deepseek",
+          "genre": "Songtext_Matrix",
+          "leak_free": "true",
+          "words": 283,
+          "reading_minutes": 1
+        }
+      ]
+    },
+    {
+      "book_id": "buch_1004_il_silenzio_dei_numeri_c_mittel",
+      "title": "Il Silenzio dei Numeri",
+      "language": "IT",
+      "style": "Distopia_SciFi",
+      "pov": "third_person",
+      "setting_summary": "Nella citta-stato di Cuneo Sette, ogni cittadino vive in moduli abitativi assegnati e viene valutato in tempo reale da un sistema di merito chiamato la Bilancia, che regola accesso a cibo, cure e movimento. Le risorse sono scarse e la densita abitativa estrema: chi scende sotto una soglia di punteggio viene trasferito nei Livelli Bassi, dove l'aria e filtrata e la sorveglianza non si interrompe mai. La Bilancia promette equita, ma i suoi criteri sono opachi e modificabili dall'alto.",
+      "characters": [
+        "Elia",
+        "Mara",
+        "Voss",
+        "Nadir",
+        "Sibilla"
+      ],
+      "chapter_count": 1,
+      "covered_articles": [
+        "art_30"
+      ],
+      "words": 964,
+      "reading_minutes": 5,
+      "cover": null,
+      "chapters": [
+        {
+          "file": "00_prolog.md",
+          "index": 0,
+          "title": "Prolog",
+          "article": "",
+          "ending_ok": "",
+          "attempts": "",
+          "model": "deepseek-chat",
+          "duration_seconds": "6.9",
+          "jaccard_max": "",
+          "tokens_generated": "776",
+          "manual_ending_code": "",
+          "backend": "deepseek",
+          "genre": "Distopia_SciFi",
+          "leak_free": "",
+          "words": 423,
+          "reading_minutes": 2
+        },
+        {
+          "file": "01_art_30_abschnitt_1_la_polvere_nei_relais.md",
+          "index": 1,
+          "title": "Abschnitt 1: La Polvere nei Relais",
+          "article": "art_30",
+          "ending_ok": "true",
+          "attempts": "3",
+          "model": "deepseek-chat",
+          "duration_seconds": "25.3",
+          "jaccard_max": "0.0",
+          "tokens_generated": "944",
+          "manual_ending_code": "S-30-01",
+          "backend": "deepseek",
+          "genre": "Distopia_SciFi",
+          "leak_free": "true",
+          "words": 541,
+          "reading_minutes": 3
+        }
+      ]
+    },
+    {
+      "book_id": "buch_1005_nachtlicht_op_de_zevende_c_mittel",
+      "title": "Nachtlicht op de Zevende Wal",
+      "language": "NL",
+      "style": "Songtext_Matrix",
+      "pov": "third_person",
+      "setting_summary": "Op een verlaten binnenplaats achter de oude zeedijk wonen vijf mensen in een omgebouwde vuurtoren die door de stad wordt gedoogd zolang de stroommeter onder een geheim maximum blijft. Elke nacht krimpt het toegestane aantal woorden dat via de enige kabel naar buiten mag, en wie te veel zegt, verliest licht. De bewoners moeten kiezen tussen zwijgen en elkaar, terwijl een jonge ambtenaar de meter komt ijken en de waarheid over de telling begint te lekken.",
+      "characters": [
+        "Wende Maris",
+        "Tobias Vlek",
+        "Suze Kwartier",
+        "Ome Bram",
+        "Liesbeth de Wit"
+      ],
+      "chapter_count": 1,
+      "covered_articles": [
+        "art_30"
+      ],
+      "words": 653,
+      "reading_minutes": 3,
+      "cover": null,
+      "chapters": [
+        {
+          "file": "00_prolog.md",
+          "index": 0,
+          "title": "Prolog",
+          "article": "",
+          "ending_ok": "",
+          "attempts": "",
+          "model": "deepseek-chat",
+          "duration_seconds": "5.9",
+          "jaccard_max": "",
+          "tokens_generated": "525",
+          "manual_ending_code": "",
+          "backend": "deepseek",
+          "genre": "Songtext_Matrix",
+          "leak_free": "",
+          "words": 284,
+          "reading_minutes": 1
+        },
+        {
+          "file": "01_art_30_abschnitt_1_de_ijking_van_de_zevende_wal.md",
+          "index": 1,
+          "title": "Abschnitt 1: De Ijking van de Zevende Wal",
+          "article": "art_30",
+          "ending_ok": "true",
+          "attempts": "1",
+          "model": "deepseek-chat",
+          "duration_seconds": "5.5",
+          "jaccard_max": "0.091",
+          "tokens_generated": "681",
+          "manual_ending_code": "Q-30-01",
+          "backend": "deepseek",
+          "genre": "Songtext_Matrix",
+          "leak_free": "true",
+          "words": 369,
+          "reading_minutes": 2
+        }
+      ]
+    },
+    {
+      "book_id": "buch_1006_a_c_pula_de_vidro_c_mittel",
+      "title": "A Cúpula de Vidro",
+      "language": "PT",
+      "style": "SciFi_Distopia",
+      "pov": "third_person",
+      "setting_summary": "Numa metrópole subterrânea chamada Cúpula, a população vive sob racionamento de ar e vigilância total exercida pelo Conselho de Pureza. Quem acumula pontos de obediência sobe de nível; quem os perde é rebaixado às galerias profundas, onde o oxigênio escasseia. O tempo de permanência em cada nível é contado por um implante que todos carregam no pulso.",
+      "characters": [
+        "Iara",
+        "Tomé",
+        "Vespa",
+        "Doutor Sombra",
+        "Rui"
+      ],
+      "chapter_count": 1,
+      "covered_articles": [
+        "art_30"
+      ],
+      "words": 1179,
+      "reading_minutes": 6,
+      "cover": null,
+      "chapters": [
+        {
+          "file": "00_prolog.md",
+          "index": 0,
+          "title": "Prolog",
+          "article": "",
+          "ending_ok": "",
+          "attempts": "",
+          "model": "deepseek-chat",
+          "duration_seconds": "7.0",
+          "jaccard_max": "",
+          "tokens_generated": "825",
+          "manual_ending_code": "",
+          "backend": "deepseek",
+          "genre": "SciFi_Distopia",
+          "leak_free": "",
+          "words": 480,
+          "reading_minutes": 2
+        },
+        {
+          "file": "01_art_30_abschnitt_1_o_pulso_morto.md",
+          "index": 1,
+          "title": "Abschnitt 1: O Pulso Morto",
+          "article": "art_30",
+          "ending_ok": "true",
+          "attempts": "1",
+          "model": "deepseek-chat",
+          "duration_seconds": "8.3",
+          "jaccard_max": "0.05",
+          "tokens_generated": "1190",
+          "manual_ending_code": "S-30-01",
+          "backend": "deepseek",
+          "genre": "SciFi_Distopia",
+          "leak_free": "true",
+          "words": 699,
+          "reading_minutes": 3
+        }
+      ]
+    },
+    {
+      "book_id": "buch_1007_ru_c_mittel",
+      "title": "Хроника Дома Счёта",
+      "language": "RU",
+      "style": "Songtext_Matrix",
+      "pov": "third_person",
+      "setting_summary": "В тесном северном городе действует Учётный Дом — учреждение, где каждому жителю ежедневно начисляют и списывают «единицы достоинства» за слова, поступки и молчание. Очередь у окошка, счётчики на стенах и вечное нехватка талонов держат людей в напряжении: похвала повышает счёт, жалоба его сжигает, а несогласие может обнулить человека за одну ночь. Вера, Марк и Тимур пытаются вести дневник прав, который сам по себе становится нарушением.",
+      "characters": [
+        "Вера Соловьёва",
+        "Марк Ковач",
+        "Старуха Зоя",
+        "Тимур Ахметов",
+        "Лена Дубова"
+      ],
+      "chapter_count": 1,
+      "covered_articles": [
+        "art_30"
+      ],
+      "words": 609,
+      "reading_minutes": 3,
+      "cover": null,
+      "chapters": [
+        {
+          "file": "00_prolog.md",
+          "index": 0,
+          "title": "Prolog",
+          "article": "",
+          "ending_ok": "",
+          "attempts": "",
+          "model": "deepseek-chat",
+          "duration_seconds": "5.0",
+          "jaccard_max": "",
+          "tokens_generated": "574",
+          "manual_ending_code": "",
+          "backend": "deepseek",
+          "genre": "Songtext_Matrix",
+          "leak_free": "",
+          "words": 255,
+          "reading_minutes": 1
+        },
+        {
+          "file": "01_art_30_abschnitt_1_papierschliff.md",
+          "index": 1,
+          "title": "Abschnitt 1: Papierschliff",
+          "article": "art_30",
+          "ending_ok": "true",
+          "attempts": "1",
+          "model": "deepseek-chat",
+          "duration_seconds": "5.0",
+          "jaccard_max": "0.0",
+          "tokens_generated": "777",
+          "manual_ending_code": "Q-30-01",
+          "backend": "deepseek",
+          "genre": "Songtext_Matrix",
+          "leak_free": "true",
+          "words": 354,
+          "reading_minutes": 2
+        }
+      ]
+    },
+    {
+      "book_id": "buch_1008_s_ngerna_fr_n_vattenverk_c_mittel",
+      "title": "Sångerna från Vattenverket",
+      "language": "SV",
+      "style": "Songtext_Matrix",
+      "pov": "first_person",
+      "setting_summary": "I det slutna vattenverket under den sönderfallande staden lever femhundra människor på ransonerat vatten och en enda röst som läser upp reglerna varje morgon. Mira Voss skriver hemliga sånger på pappersremsor som klistras i korridorerna, och varje natt försvinner någon som sjungit för högt. Trycket är tiden: varje dygn måste en invånare väljas ut för att vittna mot en annan, annars stängs vattnet av för alla.",
+      "characters": [
+        "Mira Voss",
+        "Tobias Ek",
+        "Syster Halina",
+        "Lille Orm",
+        "Rådsherre Bergvall"
+      ],
+      "chapter_count": 1,
+      "covered_articles": [
+        "art_30"
+      ],
+      "words": 741,
+      "reading_minutes": 4,
+      "cover": null,
+      "chapters": [
+        {
+          "file": "00_prolog.md",
+          "index": 0,
+          "title": "Prolog",
+          "article": "",
+          "ending_ok": "",
+          "attempts": "",
+          "model": "deepseek-chat",
+          "duration_seconds": "7.2",
+          "jaccard_max": "",
+          "tokens_generated": "722",
+          "manual_ending_code": "",
+          "backend": "deepseek",
+          "genre": "Songtext_Matrix",
+          "leak_free": "",
+          "words": 334,
+          "reading_minutes": 2
+        },
+        {
+          "file": "01_art_30_abschnitt_1_remsorna_i_mörkret.md",
+          "index": 1,
+          "title": "Abschnitt 1: Remsorna i mörkret",
+          "article": "art_30",
+          "ending_ok": "true",
+          "attempts": "1",
+          "model": "deepseek-chat",
+          "duration_seconds": "7.3",
+          "jaccard_max": "0.0",
+          "tokens_generated": "828",
+          "manual_ending_code": "Q-30-01",
+          "backend": "deepseek",
+          "genre": "Songtext_Matrix",
+          "leak_free": "true",
+          "words": 407,
+          "reading_minutes": 2
+        }
+      ]
+    },
+    {
+      "book_id": "buch_1009_kivuli_cha_kumbukumbu_c_mittel",
+      "title": "Kivuli cha Kumbukumbu",
+      "language": "SW",
+      "style": "Sayansi_Dystopia",
+      "pov": "third_person",
+      "setting_summary": "Katika jiji la chini ya ardhi la Kizazi-Kumi, mfumo wa kumbukumbu unaosimamiwa na Baraza unahifadhi na kufuta kumbukumbu za raia ili kudhibiti furaha na utii. Wakazi wanakaa katika vyumba vidogo vilivyopangwa kwa vyeo, huku kamera na alama za ufuatiliaji zikipima kila hatua, na upungufu wa hewa safi na maji ukiongeza hofu ya kila siku.",
+      "characters": [
+        "Zawadi",
+        "Mkubwa Rehema",
+        "Kito",
+        "Nuru",
+        "Babamkubwa Sefu"
+      ],
+      "chapter_count": 1,
+      "covered_articles": [
+        "art_30"
+      ],
+      "words": 940,
+      "reading_minutes": 5,
+      "cover": null,
+      "chapters": [
+        {
+          "file": "00_prolog.md",
+          "index": 0,
+          "title": "Prolog",
+          "article": "",
+          "ending_ok": "",
+          "attempts": "",
+          "model": "deepseek-chat",
+          "duration_seconds": "11.5",
+          "jaccard_max": "",
+          "tokens_generated": "1102",
+          "manual_ending_code": "",
+          "backend": "deepseek",
+          "genre": "Sayansi_Dystopia",
+          "leak_free": "",
+          "words": 432,
+          "reading_minutes": 2
+        },
+        {
+          "file": "01_art_30_abschnitt_1_kifuniko_kilichofunguliwa.md",
+          "index": 1,
+          "title": "Abschnitt 1: Kifuniko Kilichofunguliwa",
+          "article": "art_30",
+          "ending_ok": "true",
+          "attempts": "1",
+          "model": "deepseek-chat",
+          "duration_seconds": "11.7",
+          "jaccard_max": "0.0",
+          "tokens_generated": "1327",
+          "manual_ending_code": "S-30-01",
+          "backend": "deepseek",
+          "genre": "Sayansi_Dystopia",
+          "leak_free": "true",
+          "words": 508,
+          "reading_minutes": 3
+        }
+      ]
+    },
+    {
       "book_id": "buch_100_el_tribunal_de_las_aguas_turbias",
       "title": "El Tribunal de las Aguas Turbias",
       "language": "ES",
@@ -15703,6 +16341,66 @@
           "leak_free": "",
           "words": 640,
           "reading_minutes": 3
+        }
+      ]
+    },
+    {
+      "book_id": "buch_1010_zh_c_mittel",
+      "title": "静默配额",
+      "language": "ZH",
+      "style": "科幻反乌托邦",
+      "pov": "third_person",
+      "setting_summary": "公元2147年，地下城“蜂巢”依靠中央算法“衡”分配氧气、食物与工时，每人每日的“社会信用配额”决定生存资源。城市被层层监控与狭窄舱室挤压，任何情绪波动都会被记录为风险值。当“衡”开始悄悄削减人口以维持平衡，一群普通人必须在资源倒计时与彼此猜疑中决定是否违抗系统。",
+      "characters": [
+        "林澈",
+        "苏芮",
+        "老韩",
+        "阿棠",
+        "K-7"
+      ],
+      "chapter_count": 1,
+      "covered_articles": [
+        "art_30"
+      ],
+      "words": 40,
+      "reading_minutes": 1,
+      "cover": null,
+      "chapters": [
+        {
+          "file": "00_prolog.md",
+          "index": 0,
+          "title": "Prolog",
+          "article": "",
+          "ending_ok": "",
+          "attempts": "",
+          "model": "deepseek-chat",
+          "duration_seconds": "7.8",
+          "jaccard_max": "",
+          "tokens_generated": "711",
+          "manual_ending_code": "",
+          "backend": "deepseek",
+          "genre": "科幻反乌托邦",
+          "leak_free": "",
+          "words": 11,
+          "reading_minutes": 1
+        },
+        {
+          "file": "01_art_30_abschnitt_1_第七层的呼吸间隙.md",
+          "index": 1,
+          "title": "Abschnitt 1: 第七层的呼吸间隙",
+          "article": "art_30",
+          "ending_ok": "true",
+          "attempts": "2",
+          "model": "deepseek-chat",
+          "duration_seconds": "14.4",
+          "jaccard_max": "0.0",
+          "tokens_generated": "872",
+          "manual_ending_code": "S-30-01",
+          "backend": "deepseek",
+          "genre": "科幻反乌托邦",
+          "leak_free": "true",
+          "words": 29,
+          "reading_minutes": 1
         }
       ]
     },
@@ -66176,6 +66874,604 @@
           "leak_free": "",
           "words": 501,
           "reading_minutes": 3
+        }
+      ]
+    },
+    {
+      "book_id": "buch_990_a_c_pula_de_vidro_c_mittel",
+      "title": "A Cúpula de Vidro",
+      "language": "PT",
+      "style": "SciFi_Distopia",
+      "pov": "third_person",
+      "setting_summary": "Numa metrópole subterrânea chamada Cúpula, a população vive sob racionamento de ar e vigilância total exercida pelo Conselho de Pureza. Quem acumula pontos de obediência sobe de nível; quem os perde é rebaixado às galerias profundas, onde o oxigênio escasseia. O tempo de permanência em cada nível é contado por um implante que todos carregam no pulso.",
+      "characters": [
+        "Iara",
+        "Tomé",
+        "Vespa",
+        "Doutor Sombra",
+        "Rui"
+      ],
+      "chapter_count": 1,
+      "covered_articles": [
+        "art_29"
+      ],
+      "words": 1084,
+      "reading_minutes": 5,
+      "cover": null,
+      "chapters": [
+        {
+          "file": "00_prolog.md",
+          "index": 0,
+          "title": "Prolog",
+          "article": "",
+          "ending_ok": "",
+          "attempts": "",
+          "model": "deepseek-chat",
+          "duration_seconds": "7.0",
+          "jaccard_max": "",
+          "tokens_generated": "825",
+          "manual_ending_code": "",
+          "backend": "deepseek",
+          "genre": "SciFi_Distopia",
+          "leak_free": "",
+          "words": 480,
+          "reading_minutes": 2
+        },
+        {
+          "file": "01_art_29_abschnitt_1_o_fluxo_invertido.md",
+          "index": 1,
+          "title": "Abschnitt 1: O Fluxo Invertido",
+          "article": "art_29",
+          "ending_ok": "true",
+          "attempts": "1",
+          "model": "deepseek-chat",
+          "duration_seconds": "9.0",
+          "jaccard_max": "0.0",
+          "tokens_generated": "1033",
+          "manual_ending_code": "S-29-01",
+          "backend": "deepseek",
+          "genre": "SciFi_Distopia",
+          "leak_free": "true",
+          "words": 604,
+          "reading_minutes": 3
+        }
+      ]
+    },
+    {
+      "book_id": "buch_991_ru_c_mittel",
+      "title": "Хроника Дома Счёта",
+      "language": "RU",
+      "style": "Songtext_Matrix",
+      "pov": "third_person",
+      "setting_summary": "В тесном северном городе действует Учётный Дом — учреждение, где каждому жителю ежедневно начисляют и списывают «единицы достоинства» за слова, поступки и молчание. Очередь у окошка, счётчики на стенах и вечное нехватка талонов держат людей в напряжении: похвала повышает счёт, жалоба его сжигает, а несогласие может обнулить человека за одну ночь. Вера, Марк и Тимур пытаются вести дневник прав, который сам по себе становится нарушением.",
+      "characters": [
+        "Вера Соловьёва",
+        "Марк Ковач",
+        "Старуха Зоя",
+        "Тимур Ахметов",
+        "Лена Дубова"
+      ],
+      "chapter_count": 1,
+      "covered_articles": [
+        "art_29"
+      ],
+      "words": 624,
+      "reading_minutes": 3,
+      "cover": null,
+      "chapters": [
+        {
+          "file": "00_prolog.md",
+          "index": 0,
+          "title": "Prolog",
+          "article": "",
+          "ending_ok": "",
+          "attempts": "",
+          "model": "deepseek-chat",
+          "duration_seconds": "5.0",
+          "jaccard_max": "",
+          "tokens_generated": "574",
+          "manual_ending_code": "",
+          "backend": "deepseek",
+          "genre": "Songtext_Matrix",
+          "leak_free": "",
+          "words": 255,
+          "reading_minutes": 1
+        },
+        {
+          "file": "01_art_29_abschnitt_1_калибровка_по_статье_двадцат.md",
+          "index": 1,
+          "title": "Abschnitt 1: Калибровка по статье двадцать девять",
+          "article": "art_29",
+          "ending_ok": "true",
+          "attempts": "1",
+          "model": "deepseek-chat",
+          "duration_seconds": "8.2",
+          "jaccard_max": "0.0",
+          "tokens_generated": "831",
+          "manual_ending_code": "Q-29-01",
+          "backend": "deepseek",
+          "genre": "Songtext_Matrix",
+          "leak_free": "true",
+          "words": 369,
+          "reading_minutes": 2
+        }
+      ]
+    },
+    {
+      "book_id": "buch_992_s_ngerna_fr_n_vattenverk_c_mittel",
+      "title": "Sångerna från Vattenverket",
+      "language": "SV",
+      "style": "Songtext_Matrix",
+      "pov": "first_person",
+      "setting_summary": "I det slutna vattenverket under den sönderfallande staden lever femhundra människor på ransonerat vatten och en enda röst som läser upp reglerna varje morgon. Mira Voss skriver hemliga sånger på pappersremsor som klistras i korridorerna, och varje natt försvinner någon som sjungit för högt. Trycket är tiden: varje dygn måste en invånare väljas ut för att vittna mot en annan, annars stängs vattnet av för alla.",
+      "characters": [
+        "Mira Voss",
+        "Tobias Ek",
+        "Syster Halina",
+        "Lille Orm",
+        "Rådsherre Bergvall"
+      ],
+      "chapter_count": 1,
+      "covered_articles": [
+        "art_29"
+      ],
+      "words": 726,
+      "reading_minutes": 4,
+      "cover": null,
+      "chapters": [
+        {
+          "file": "00_prolog.md",
+          "index": 0,
+          "title": "Prolog",
+          "article": "",
+          "ending_ok": "",
+          "attempts": "",
+          "model": "deepseek-chat",
+          "duration_seconds": "7.2",
+          "jaccard_max": "",
+          "tokens_generated": "722",
+          "manual_ending_code": "",
+          "backend": "deepseek",
+          "genre": "Songtext_Matrix",
+          "leak_free": "",
+          "words": 334,
+          "reading_minutes": 2
+        },
+        {
+          "file": "01_art_29_abschnitt_1_rörets_damm.md",
+          "index": 1,
+          "title": "Abschnitt 1: Rörets Damm",
+          "article": "art_29",
+          "ending_ok": "true",
+          "attempts": "1",
+          "model": "deepseek-chat",
+          "duration_seconds": "8.3",
+          "jaccard_max": "0.0",
+          "tokens_generated": "824",
+          "manual_ending_code": "Q-29-01",
+          "backend": "deepseek",
+          "genre": "Songtext_Matrix",
+          "leak_free": "true",
+          "words": 392,
+          "reading_minutes": 2
+        }
+      ]
+    },
+    {
+      "book_id": "buch_993_kivuli_cha_kumbukumbu_c_mittel",
+      "title": "Kivuli cha Kumbukumbu",
+      "language": "SW",
+      "style": "Sayansi_Dystopia",
+      "pov": "third_person",
+      "setting_summary": "Katika jiji la chini ya ardhi la Kizazi-Kumi, mfumo wa kumbukumbu unaosimamiwa na Baraza unahifadhi na kufuta kumbukumbu za raia ili kudhibiti furaha na utii. Wakazi wanakaa katika vyumba vidogo vilivyopangwa kwa vyeo, huku kamera na alama za ufuatiliaji zikipima kila hatua, na upungufu wa hewa safi na maji ukiongeza hofu ya kila siku.",
+      "characters": [
+        "Zawadi",
+        "Mkubwa Rehema",
+        "Kito",
+        "Nuru",
+        "Babamkubwa Sefu"
+      ],
+      "chapter_count": 1,
+      "covered_articles": [
+        "art_29"
+      ],
+      "words": 1083,
+      "reading_minutes": 5,
+      "cover": null,
+      "chapters": [
+        {
+          "file": "00_prolog.md",
+          "index": 0,
+          "title": "Prolog",
+          "article": "",
+          "ending_ok": "",
+          "attempts": "",
+          "model": "deepseek-chat",
+          "duration_seconds": "11.5",
+          "jaccard_max": "",
+          "tokens_generated": "1102",
+          "manual_ending_code": "",
+          "backend": "deepseek",
+          "genre": "Sayansi_Dystopia",
+          "leak_free": "",
+          "words": 432,
+          "reading_minutes": 2
+        },
+        {
+          "file": "01_art_29_abschnitt_1_sauti_katika_mabomba.md",
+          "index": 1,
+          "title": "Abschnitt 1: Sauti Katika Mabomba",
+          "article": "art_29",
+          "ending_ok": "true",
+          "attempts": "1",
+          "model": "deepseek-chat",
+          "duration_seconds": "20.9",
+          "jaccard_max": "0.071",
+          "tokens_generated": "1721",
+          "manual_ending_code": "S-29-01",
+          "backend": "deepseek",
+          "genre": "Sayansi_Dystopia",
+          "leak_free": "true",
+          "words": 651,
+          "reading_minutes": 3
+        }
+      ]
+    },
+    {
+      "book_id": "buch_994_uk_c_mittel",
+      "title": "Крамниця позичених голосів",
+      "language": "UK",
+      "style": "Songtext_Matrix",
+      "pov": "first_person",
+      "setting_summary": "У прифронтовому місті діє підпільна крамниця, де люди обмінюють власні голоси на позичені — щоб висловитися там, де заборонено. Кожен позичений голос має термін дії, а за прострочення платять спогадом. Оксана веде облік, поки місто вчиться чути одне одного без страху.",
+      "characters": [
+        "Оксана Гриб",
+        "Тарас Вовк",
+        "Марта Дзвін",
+        "Пан Лис",
+        "Соломія"
+      ],
+      "chapter_count": 1,
+      "covered_articles": [
+        "art_30"
+      ],
+      "words": 838,
+      "reading_minutes": 4,
+      "cover": null,
+      "chapters": [
+        {
+          "file": "00_prolog.md",
+          "index": 0,
+          "title": "Prolog",
+          "article": "",
+          "ending_ok": "",
+          "attempts": "",
+          "model": "deepseek-chat",
+          "duration_seconds": "8.2",
+          "jaccard_max": "",
+          "tokens_generated": "1003",
+          "manual_ending_code": "",
+          "backend": "deepseek",
+          "genre": "Songtext_Matrix",
+          "leak_free": "",
+          "words": 398,
+          "reading_minutes": 2
+        },
+        {
+          "file": "01_art_30_abschnitt_1_релеї_й_пил.md",
+          "index": 1,
+          "title": "Abschnitt 1: Релеї й пил",
+          "article": "art_30",
+          "ending_ok": "true",
+          "attempts": "1",
+          "model": "deepseek-chat",
+          "duration_seconds": "9.0",
+          "jaccard_max": "0.114",
+          "tokens_generated": "1072",
+          "manual_ending_code": "Q-30-01",
+          "backend": "deepseek",
+          "genre": "Songtext_Matrix",
+          "leak_free": "true",
+          "words": 440,
+          "reading_minutes": 2
+        }
+      ]
+    },
+    {
+      "book_id": "buch_995_zh_c_mittel",
+      "title": "静默配额",
+      "language": "ZH",
+      "style": "科幻反乌托邦",
+      "pov": "third_person",
+      "setting_summary": "公元2147年，地下城“蜂巢”依靠中央算法“衡”分配氧气、食物与工时，每人每日的“社会信用配额”决定生存资源。城市被层层监控与狭窄舱室挤压，任何情绪波动都会被记录为风险值。当“衡”开始悄悄削减人口以维持平衡，一群普通人必须在资源倒计时与彼此猜疑中决定是否违抗系统。",
+      "characters": [
+        "林澈",
+        "苏芮",
+        "老韩",
+        "阿棠",
+        "K-7"
+      ],
+      "chapter_count": 1,
+      "covered_articles": [
+        "art_29"
+      ],
+      "words": 39,
+      "reading_minutes": 1,
+      "cover": null,
+      "chapters": [
+        {
+          "file": "00_prolog.md",
+          "index": 0,
+          "title": "Prolog",
+          "article": "",
+          "ending_ok": "",
+          "attempts": "",
+          "model": "deepseek-chat",
+          "duration_seconds": "7.8",
+          "jaccard_max": "",
+          "tokens_generated": "711",
+          "manual_ending_code": "",
+          "backend": "deepseek",
+          "genre": "科幻反乌托邦",
+          "leak_free": "",
+          "words": 11,
+          "reading_minutes": 1
+        },
+        {
+          "file": "01_art_29_abschnitt_1_纸屑与校准余量.md",
+          "index": 1,
+          "title": "Abschnitt 1: 纸屑与校准余量",
+          "article": "art_29",
+          "ending_ok": "true",
+          "attempts": "1",
+          "model": "deepseek-chat",
+          "duration_seconds": "9.6",
+          "jaccard_max": "0.0",
+          "tokens_generated": "916",
+          "manual_ending_code": "S-29-01",
+          "backend": "deepseek",
+          "genre": "科幻反乌托邦",
+          "leak_free": "true",
+          "words": 28,
+          "reading_minutes": 1
+        }
+      ]
+    },
+    {
+      "book_id": "buch_996_ar_c_mittel",
+      "title": "مرايا الأرشيف المائي",
+      "language": "AR",
+      "style": "Songtext_Matrix",
+      "pov": "third_person",
+      "setting_summary": "مدينةٌ ساحليةٌ محاصرةٌ بجدارٍ إسمنتيٍّ عالٍ، تُقاس فيها حياةُ السكان بكميّة المياه المخصّصة لكلّ بيتٍ وتُسجَّل أنفاسُهم في أرشيفٍ مركزيٍّ لا يُفتح إلا بإذنٍ. تعيش سلمى ويوسف وحفيظة وبرهان ونضال داخل حيّ الأزقّة الضيّقة حيث تتقاطع الرقابةُ والجفافُ والحاجةُ إلى الكلام، فيصير كلُّ اعتراضٍ على جدول التوزيع معركةً حول الكرامة والمساواة وحقّ الحياة.",
+      "characters": [
+        "سلمى الهاربة",
+        "يوسف الناسخ",
+        "حفيظة الشاهدة",
+        "برهان الحارس",
+        "نضال الصغيرة"
+      ],
+      "chapter_count": 1,
+      "covered_articles": [
+        "art_29"
+      ],
+      "words": 773,
+      "reading_minutes": 4,
+      "cover": null,
+      "chapters": [
+        {
+          "file": "00_prolog.md",
+          "index": 0,
+          "title": "Prolog",
+          "article": "",
+          "ending_ok": "",
+          "attempts": "",
+          "model": "deepseek-chat",
+          "duration_seconds": "6.6",
+          "jaccard_max": "",
+          "tokens_generated": "718",
+          "manual_ending_code": "",
+          "backend": "deepseek",
+          "genre": "Songtext_Matrix",
+          "leak_free": "",
+          "words": 221,
+          "reading_minutes": 1
+        },
+        {
+          "file": "01_art_29_abschnitt_1_مرايا_الأرشيف_المائي_البوابة.md",
+          "index": 1,
+          "title": "Abschnitt 1: مرايا الأرشيف المائي — البوابةُ الخلفيّة",
+          "article": "art_29",
+          "ending_ok": "true",
+          "attempts": "1",
+          "model": "deepseek-chat",
+          "duration_seconds": "14.2",
+          "jaccard_max": "0.028",
+          "tokens_generated": "1556",
+          "manual_ending_code": "Q-29-01",
+          "backend": "deepseek",
+          "genre": "Songtext_Matrix",
+          "leak_free": "true",
+          "words": 552,
+          "reading_minutes": 3
+        }
+      ]
+    },
+    {
+      "book_id": "buch_997_the_whispering_vine_c_mittel",
+      "title": "The Whispering Vine",
+      "language": "EN",
+      "style": "Parable",
+      "pov": "third_person",
+      "setting_summary": "Set in the dense, ancient forest of Eldoria, where time seems to move in slow, deliberate steps. The forest is a place of both beauty and danger, with a network of hidden paths and mysterious whispers that guide those who listen carefully.",
+      "characters": [
+        "Elian",
+        "Aria",
+        "Kael"
+      ],
+      "chapter_count": 1,
+      "covered_articles": [
+        "art_29"
+      ],
+      "words": 1344,
+      "reading_minutes": 7,
+      "cover": null,
+      "chapters": [
+        {
+          "file": "00_prolog.md",
+          "index": 0,
+          "title": "Prolog",
+          "article": "",
+          "ending_ok": "",
+          "attempts": "",
+          "model": "qwen2.5:7b",
+          "duration_seconds": "61.8",
+          "jaccard_max": "",
+          "tokens_generated": "669",
+          "manual_ending_code": "",
+          "backend": "ollama",
+          "genre": "Parable",
+          "leak_free": "",
+          "words": 536,
+          "reading_minutes": 3
+        },
+        {
+          "file": "01_art_29_abschnitt_1_the_calibration_of_dust.md",
+          "index": 1,
+          "title": "Abschnitt 1: The Calibration of Dust",
+          "article": "art_29",
+          "ending_ok": "true",
+          "attempts": "1",
+          "model": "deepseek-chat",
+          "duration_seconds": "10.4",
+          "jaccard_max": "0.06",
+          "tokens_generated": "1036",
+          "manual_ending_code": "D-29-01",
+          "backend": "deepseek",
+          "genre": "Parable",
+          "leak_free": "true",
+          "words": 808,
+          "reading_minutes": 4
+        }
+      ]
+    },
+    {
+      "book_id": "buch_998_la_nave_de_los_turnos_ro_c_mittel",
+      "title": "La nave de los turnos rotos",
+      "language": "ES",
+      "style": "Songtext_Matrix",
+      "pov": "third_person",
+      "setting_summary": "Una plataforma flotante de reciclaje llamada El Turno, anclada en un mar muerto, donde cada habitante debe renovar a diario su derecho a respirar aire filtrado mediante una cuota de trabajo y silencio. La Contadora administra los turnos desde una torre de vidrio opaco, mientras la escasez de agua y la vigilancia constante convierten cada palabra en un riesgo. Amara, Tobías, Nieve y Sergio descubren que los registros de turnos ocultan una lista de personas a las que se les niega la existencia, y deberán decidir si cantar lo que saben o seguir respirando.",
+      "characters": [
+        "Amara Vent",
+        "Tobías Rez",
+        "La Contadora",
+        "Nieve",
+        "Sergio Umbral"
+      ],
+      "chapter_count": 1,
+      "covered_articles": [
+        "art_29"
+      ],
+      "words": 813,
+      "reading_minutes": 4,
+      "cover": null,
+      "chapters": [
+        {
+          "file": "00_prolog.md",
+          "index": 0,
+          "title": "Prolog",
+          "article": "",
+          "ending_ok": "",
+          "attempts": "",
+          "model": "deepseek-chat",
+          "duration_seconds": "5.7",
+          "jaccard_max": "",
+          "tokens_generated": "732",
+          "manual_ending_code": "",
+          "backend": "deepseek",
+          "genre": "Songtext_Matrix",
+          "leak_free": "",
+          "words": 396,
+          "reading_minutes": 2
+        },
+        {
+          "file": "01_art_29_abschnitt_1_la_calibración_del_aire.md",
+          "index": 1,
+          "title": "Abschnitt 1: La calibración del aire",
+          "article": "art_29",
+          "ending_ok": "true",
+          "attempts": "1",
+          "model": "deepseek-chat",
+          "duration_seconds": "5.4",
+          "jaccard_max": "0.0",
+          "tokens_generated": "756",
+          "manual_ending_code": "Q-29-01",
+          "backend": "deepseek",
+          "genre": "Songtext_Matrix",
+          "leak_free": "true",
+          "words": 417,
+          "reading_minutes": 2
+        }
+      ]
+    },
+    {
+      "book_id": "buch_999_fa_c_mittel",
+      "title": "آوازِ برجِ ساعتِ آبی",
+      "language": "FA",
+      "style": "Songtext_Matrix",
+      "pov": "third_person",
+      "setting_summary": "در برجی بندری که ساعتِ مرکزی‌اش هر روز چند دقیقه عقب می‌افتد و نگهبانان زمان را سلاحِ فشار ساخته‌اند، گروهی کوچک از ساکنان باید میان اطاعت و اعتراض انتخاب کنند. هر فصل یک پروندهٔ تازه از سکوت، صدا و حقِ نفس کشیدن را در ترانه‌های موزون می‌گشاید.",
+      "characters": [
+        "نگار",
+        "بهرام",
+        "شیرین",
+        "کاوه",
+        "مادر روشنک"
+      ],
+      "chapter_count": 1,
+      "covered_articles": [
+        "art_30"
+      ],
+      "words": 660,
+      "reading_minutes": 3,
+      "cover": null,
+      "chapters": [
+        {
+          "file": "00_prolog.md",
+          "index": 0,
+          "title": "Prolog",
+          "article": "",
+          "ending_ok": "",
+          "attempts": "",
+          "model": "deepseek-chat",
+          "duration_seconds": "5.1",
+          "jaccard_max": "",
+          "tokens_generated": "623",
+          "manual_ending_code": "",
+          "backend": "deepseek",
+          "genre": "Songtext_Matrix",
+          "leak_free": "",
+          "words": 225,
+          "reading_minutes": 1
+        },
+        {
+          "file": "01_art_30_بخش_۱_پرونده_کالیبراسیون_در_برج_آبی.md",
+          "index": 1,
+          "title": "بخش ۱: پروندهٔ کالیبراسیون در برجِ آبی",
+          "article": "art_30",
+          "ending_ok": "true",
+          "attempts": "1",
+          "model": "deepseek-chat",
+          "duration_seconds": "7.5",
+          "jaccard_max": "0.043",
+          "tokens_generated": "1030",
+          "manual_ending_code": "Q-30-01",
+          "backend": "deepseek",
+          "genre": "Songtext_Matrix",
+          "leak_free": "true",
+          "words": 435,
+          "reading_minutes": 2
         }
       ]
     }

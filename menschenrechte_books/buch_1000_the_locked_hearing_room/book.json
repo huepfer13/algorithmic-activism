@@ -1,0 +1,18 @@
+{
+  "book_id": "buch_1000_the_locked_hearing_room",
+  "title": "The Locked Hearing Room",
+  "pov": "third_person",
+  "language": "EN",
+  "style": "Chamber_Play",
+  "setting_summary": "A decommissioned customs inspection chamber beneath a border archive, where four people are sealed in for a nine-hour evidentiary session that no one outside will acknowledge. The room's air, light, and single locked door are rationed by a remote supervisor who can hear everything but answer nothing, forcing the occupants to negotiate the terms of their own confinement and, eventually, the rights each believes the others have forfeited.",
+  "characters": [
+    "Mara Voss",
+    "Elias Brandt",
+    "Junia Reyes",
+    "Otto Krell"
+  ],
+  "covered_articles": [],
+  "current_chapter": 0,
+  "created_at": "2026-12-03T23:05:50.711792+00:00",
+  "_hinweis": "current_chapter ist nur ein Cache — massgeblich ist der Dateibestand im Ordner."
+}
