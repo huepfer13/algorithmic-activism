@@ -152,7 +152,16 @@ def main() -> int:
         if rest:
             kandidaten = rest
     if not kandidaten:
-        print("  alle Sprachen vollständig — nichts zu tun"); return 0
+        # Ohne Protokollzeile meldet der Wächter nach 180 Minuten "STILLSTAND",
+        # obwohl die Pipeline fertig ist. Ein Lauf ohne Arbeit ist ein gültiger Lauf.
+        print("  alle Sprachen vollständig — nichts zu tun")
+        sys.path.insert(0, os.path.join(REPO, "scripts"))
+        import abc_lauf
+        abc_lauf.protokollieren({"zeit": __import__("datetime").datetime.now().isoformat(timespec="seconds"),
+                                 "sprache": None, "artikel": None, "exit": 0,
+                                 "status": "keine Arbeit: alle Sprachen vollstaendig",
+                                 "quelle": "abc_tick"})
+        return 0
     # Sprache mit den meisten offenen Artikeln; bei Gleichstand rotieren
     max_offen = max(k[0] for k in kandidaten)
     gleich = sorted(s for n, s in kandidaten if n == max_offen)

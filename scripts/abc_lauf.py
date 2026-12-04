@@ -105,8 +105,14 @@ def verhandelt(lang: str) -> set:
 
 
 def offene_artikel(lang: str, meta: dict) -> str:
-    """Nächster Artikel, den die Sprache noch nicht verhandelt hat."""
-    covered = verhandelt(lang) | set(meta.get("covered_articles") or [])
+    """Nächster Artikel, den die Sprache noch nicht verhandelt hat.
+
+    Nur `verhandelt()` zaehlt: die `covered_articles` im book.json werden auch fuer
+    gescheiterte Kapitel geschrieben und behaupten dann Fortschritt, den es nicht gibt
+    (gemessen 2026-12-04: fa/ja/ko meldeten "1 offen", lieferten aber keinen Artikel,
+    weil art_01 nur in der Meta-Liste stand — der Lauf endete im Nichts).
+    """
+    covered = verhandelt(lang)
     for i in range(1, 31):
         kennung = f"art_{i:02d}"
         if kennung not in covered:
