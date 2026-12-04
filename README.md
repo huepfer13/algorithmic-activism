@@ -177,11 +177,11 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 
 | Kennzahl | Wert |
 |---|---:|
-| Bände | 1009 |
-| Kapitel | 1402 |
+| Bände | 1010 |
+| Kapitel | 1403 |
 | Artikel-Abdeckung (Summe über Sprachen) | 570 / 570 |
 | Sprachen | 19 |
-| Zeichen im Korpus | 4.391.303 |
+| Zeichen im Korpus | 4.394.655 |
 
 **Abdeckung je Sprache** (Kapitel / Artikel von 30)
 
@@ -204,7 +204,7 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 | RU | 30 | 31 | 30 / 30 |
 | SV | 75 | 75 | 30 / 30 |
 | SW | 48 | 34 | 30 / 30 |
-| UK | 50 | 33 | 30 / 30 |
+| UK | 51 | 34 | 30 / 30 |
 | ZH | 48 | 31 | 30 / 30 |
 
 **Varianten (A = Wortlaut, B = Bedeutung, C = SALT)**
@@ -216,7 +216,7 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 | B | 25 | 2% |
 | C | 25 | 2% |
 | C2 | 3 | 0% |
-| C3 | 683 | 68% |
+| C3 | 684 | 68% |
 
 **Stil-Verteilung** (Stil ist je Band fest; innerhalb eines Bandes wechselt er nicht)
 
@@ -243,6 +243,6 @@ venv required) with the tools `daemon_status`, `daemon_start`, `daemon_stop`, `g
 **Diversität** (je niedriger der erste Wert, desto weniger Schablone)
 
 * Häufigste Stil-Phrase: `filtered reese bass` in 16% der Zuordnungen
-* Bände mit genau 5 Figuren: 929 von 999 (93%)
+* Bände mit genau 5 Figuren: 930 von 1000 (93%)
 
 <!-- END_DYNAMIC_STATS -->
